@@ -1,4 +1,4 @@
-# Discord Bot
+# Personal Discord Bot
 
 Personal automation platform originally created in 2021 while
 learning Python and Discord bot development.
