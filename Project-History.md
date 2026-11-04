@@ -24,7 +24,7 @@ Track personal expenses. Automate manual data entry.
 Technologies used:
 
 - Gemini flash lite API
-- Google Workspace API
+- Google AI studio
 
 Added:
 - AI receipt processing
