@@ -40,6 +40,10 @@ Historical records
 4. Detects date 
 5. Detects payment method 
 
-## Validation Checks: - Duplicate entries - Missing data - Sheet integrity 
+## Validation Checks: 
+- Duplicate entries 
+- Missing data 
+- Sheet integrity 
 
-## Output Expense added to monthly workbook.
+## Output 
+Expense added to monthly workbook.
