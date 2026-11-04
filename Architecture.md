@@ -19,12 +19,12 @@ Expense Database
 
 # Discord Layer:
 
-> User interaction
-> Command processing
+- User interaction
+- Command processing
 
 AI Layer:
-> Receipt parsing
-> Data transformation
+- Receipt parsing
+- Data transformation
 
 Data Layer:
 Storage
