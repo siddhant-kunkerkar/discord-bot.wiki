@@ -27,9 +27,8 @@ AI Layer:
 - Data transformation
 
 Data Layer:
-Storage
-Reporting
-Historical records
+- Storage
+- Reporting
 
 # Expense Automation Workflow 
 ## Input User uploads: - Receipt image - Multiple receipts 
