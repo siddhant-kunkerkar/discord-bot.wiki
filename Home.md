@@ -9,9 +9,8 @@ finance tracking.
 
 Current capabilities include:
 
-- Expense logging
-- Receipt processing
-- Google Sheets integration
-- AI-assisted categorization
+- Basic server moderation
+- Log expenses to a sheets database
+- Mini games 
 
 Status: Active
