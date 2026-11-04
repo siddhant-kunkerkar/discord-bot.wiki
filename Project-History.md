@@ -10,16 +10,21 @@ Features:
 - Bot experimentation
 - Mini-games
 
-Technologies:
+Technologies used:
 
 - Python
-- discord.py
+- Discord API
 
 ## Phase 2 (2025)
 
 Goal:
 
 Track personal expenses. Automate manual data entry.
+
+Technologies used:
+
+- Gemini flash lite API
+- Google Workspace API
 
 Added:
 - AI receipt processing
