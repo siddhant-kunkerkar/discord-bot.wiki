@@ -15,7 +15,7 @@ Technologies:
 - Python
 - discord.py
 
-## Phase 2
+## Phase 2 (2025)
 
 Goal:
 
