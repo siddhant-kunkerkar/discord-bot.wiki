@@ -19,30 +19,15 @@ Technologies:
 
 Goal:
 
-Track personal expenses.
+Track personal expenses. Automate manual data entry.
 
 Added:
-
-- Expense records
-- Categories
-- Balance tracking
-
-## Phase 3
-
-Goal:
-
-Reduce manual data entry.
-
-Added:
-
 - AI receipt processing
 - Sheet automation
 - Validation logic
-
+- Expense records
+- Categories
 Outcome:
 
-Manual entry:
-120 seconds
-
-Automated:
-~3 seconds
+Manual entry: 120 seconds
+Automated:    ~3 seconds
